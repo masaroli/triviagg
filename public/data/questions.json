@@ -1298,5 +1298,615 @@
     ],
     "correctAnswer": "Yunta / Compinche",
     "difficulty": "medio"
+  },
+  {
+    "id": 101,
+    "category": "Historia",
+    "question": "¿En qué año llegó Cristóbal Colón a América?",
+    "options": [
+      "1492",
+      "1500",
+      "1485",
+      "1510"
+    ],
+    "correctAnswer": "1492",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 102,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de Brasil?",
+    "options": [
+      "Río de Janeiro",
+      "Brasilia",
+      "São Paulo",
+      "Salvador"
+    ],
+    "correctAnswer": "Brasilia",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 103,
+    "category": "Ciencia",
+    "question": "¿Qué planeta es conocido como el planeta rojo?",
+    "options": [
+      "Venus",
+      "Marte",
+      "Júpiter",
+      "Saturno"
+    ],
+    "correctAnswer": "Marte",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 104,
+    "category": "Historia",
+    "question": "¿Quién lideró la expedición que dio la primera vuelta al mundo?",
+    "options": [
+      "Cristóbal Colón",
+      "Fernando de Magallanes",
+      "Américo Vespucio",
+      "Hernán Cortés"
+    ],
+    "correctAnswer": "Fernando de Magallanes",
+    "difficulty": "medio"
+  },
+  {
+    "id": 105,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de Chile?",
+    "options": [
+      "Valparaíso",
+      "Santiago",
+      "Concepción",
+      "La Serena"
+    ],
+    "correctAnswer": "Santiago",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 106,
+    "category": "Ciencia",
+    "question": "¿Qué gas es el más abundante en la atmósfera terrestre?",
+    "options": [
+      "Oxígeno",
+      "Nitrógeno",
+      "Hidrógeno",
+      "Dióxido de carbono"
+    ],
+    "correctAnswer": "Nitrógeno",
+    "difficulty": "medio"
+  },
+  {
+    "id": 107,
+    "category": "Deportes",
+    "question": "¿Cuántos jugadores tiene un equipo de fútbol en la cancha?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": "11",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 108,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de Uruguay?",
+    "options": [
+      "Montevideo",
+      "Punta del Este",
+      "Colonia",
+      "Salto"
+    ],
+    "correctAnswer": "Montevideo",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 109,
+    "category": "Ciencia",
+    "question": "¿Qué órgano bombea la sangre en el cuerpo humano?",
+    "options": [
+      "Pulmón",
+      "Cerebro",
+      "Corazón",
+      "Hígado"
+    ],
+    "correctAnswer": "Corazón",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 110,
+    "category": "Historia",
+    "question": "¿En qué país comenzó la Revolución Industrial?",
+    "options": [
+      "Francia",
+      "Alemania",
+      "Inglaterra",
+      "Estados Unidos"
+    ],
+    "correctAnswer": "Inglaterra",
+    "difficulty": "medio"
+  },
+  {
+    "id": 111,
+    "category": "Cultura",
+    "question": "¿Quién escribió 'Rayuela'?",
+    "options": [
+      "Jorge Luis Borges",
+      "Julio Cortázar",
+      "Ernesto Sabato",
+      "Adolfo Bioy Casares"
+    ],
+    "correctAnswer": "Julio Cortázar",
+    "difficulty": "medio"
+  },
+  {
+    "id": 112,
+    "category": "Ciencia",
+    "question": "¿Cuál es el satélite natural de la Tierra?",
+    "options": [
+      "Europa",
+      "Titán",
+      "La Luna",
+      "Ío"
+    ],
+    "correctAnswer": "La Luna",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 113,
+    "category": "Geografía",
+    "question": "¿Cuál es el lago más grande de América del Sur?",
+    "options": [
+      "Titicaca",
+      "Maracaibo",
+      "Argentino",
+      "Nahuel Huapi"
+    ],
+    "correctAnswer": "Titicaca",
+    "difficulty": "medio"
+  },
+  {
+    "id": 114,
+    "category": "Deportes",
+    "question": "¿Cuántos sets se necesitan para ganar un partido de tenis masculino en Grand Slam?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "3",
+    "difficulty": "medio"
+  },
+  {
+    "id": 115,
+    "category": "Ciencia",
+    "question": "¿Qué vitamina produce el cuerpo humano al exponerse al sol?",
+    "options": [
+      "A",
+      "B12",
+      "C",
+      "D"
+    ],
+    "correctAnswer": "D",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 116,
+    "category": "Geografía",
+    "question": "¿Qué cordillera atraviesa gran parte de Sudamérica?",
+    "options": [
+      "Andes",
+      "Alpes",
+      "Himalaya",
+      "Pirineos"
+    ],
+    "correctAnswer": "Andes",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 117,
+    "category": "Historia",
+    "question": "¿Quién fue el libertador de Argentina, Chile y Perú?",
+    "options": [
+      "Simón Bolívar",
+      "José de San Martín",
+      "Manuel Belgrano",
+      "Bernardo O’Higgins"
+    ],
+    "correctAnswer": "José de San Martín",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 118,
+    "category": "Ciencia",
+    "question": "¿Cuántos huesos tiene el cuerpo humano adulto aproximadamente?",
+    "options": [
+      "206",
+      "150",
+      "180",
+      "230"
+    ],
+    "correctAnswer": "206",
+    "difficulty": "medio"
+  },
+  {
+    "id": 119,
+    "category": "Geografía",
+    "question": "¿Cuál es el río más caudaloso del mundo?",
+    "options": [
+      "Nilo",
+      "Amazonas",
+      "Yangtsé",
+      "Danubio"
+    ],
+    "correctAnswer": "Amazonas",
+    "difficulty": "medio"
+  },
+  {
+    "id": 120,
+    "category": "Cultura",
+    "question": "¿Quién compuso 'La Cumparsita'?",
+    "options": [
+      "Gerardo Matos Rodríguez",
+      "Carlos Gardel",
+      "Astor Piazzolla",
+      "Aníbal Troilo"
+    ],
+    "correctAnswer": "Gerardo Matos Rodríguez",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 121,
+    "category": "Historia",
+    "question": "¿En qué año cayó el Muro de Berlín?",
+    "options": [
+      "1987",
+      "1989",
+      "1991",
+      "1985"
+    ],
+    "correctAnswer": "1989",
+    "difficulty": "medio"
+  },
+  {
+    "id": 122,
+    "category": "Geografía",
+    "question": "¿Cuál es el continente más poblado del mundo?",
+    "options": [
+      "Europa",
+      "África",
+      "Asia",
+      "América"
+    ],
+    "correctAnswer": "Asia",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 123,
+    "category": "Ciencia",
+    "question": "¿Qué elemento químico tiene el símbolo O?",
+    "options": [
+      "Oro",
+      "Osmio",
+      "Oxígeno",
+      "Óxido"
+    ],
+    "correctAnswer": "Oxígeno",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 124,
+    "category": "Deportes",
+    "question": "¿Cada cuántos años se celebran los Juegos Olímpicos?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "4",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 125,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de España?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Sevilla",
+      "Valencia"
+    ],
+    "correctAnswer": "Madrid",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 126,
+    "category": "Ciencia",
+    "question": "¿Qué planeta tiene los anillos más visibles?",
+    "options": [
+      "Júpiter",
+      "Saturno",
+      "Urano",
+      "Neptuno"
+    ],
+    "correctAnswer": "Saturno",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 127,
+    "category": "Historia",
+    "question": "¿Quién fue el primer hombre en pisar la Luna?",
+    "options": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Michael Collins"
+    ],
+    "correctAnswer": "Neil Armstrong",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 128,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de Canadá?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa",
+      "Montreal"
+    ],
+    "correctAnswer": "Ottawa",
+    "difficulty": "medio"
+  },
+  {
+    "id": 129,
+    "category": "Ciencia",
+    "question": "¿Qué parte del cuerpo controla el sistema nervioso?",
+    "options": [
+      "Pulmón",
+      "Cerebro",
+      "Riñón",
+      "Estómago"
+    ],
+    "correctAnswer": "Cerebro",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 130,
+    "category": "Deportes",
+    "question": "¿Qué país ganó el Mundial de fútbol de 2018?",
+    "options": [
+      "Brasil",
+      "Alemania",
+      "Francia",
+      "Croacia"
+    ],
+    "correctAnswer": "Francia",
+    "difficulty": "fácil"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'La noche estrellada'?",
+    "options": [
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Salvador Dalí"
+    ],
+    "answer": "Vincent van Gogh"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor argentino creó la obra 'Manifestación'?",
+    "options": [
+      "Antonio Berni",
+      "Benito Quinquela Martín",
+      "Xul Solar",
+      "Raúl Soldi"
+    ],
+    "answer": "Antonio Berni"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó el techo de la Capilla Sixtina?",
+    "options": [
+      "Leonardo da Vinci",
+      "Rafael",
+      "Miguel Ángel",
+      "Caravaggio"
+    ],
+    "answer": "Miguel Ángel"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista argentino es famoso por pintar escenas del puerto de La Boca?",
+    "options": [
+      "Antonio Berni",
+      "Benito Quinquela Martín",
+      "Xul Solar",
+      "Emilio Pettoruti"
+    ],
+    "answer": "Benito Quinquela Martín"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'La persistencia de la memoria' (los relojes derretidos)?",
+    "options": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Joan Miró",
+      "René Magritte"
+    ],
+    "answer": "Salvador Dalí"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor español es considerado uno de los creadores del cubismo?",
+    "options": [
+      "Francisco Goya",
+      "Diego Velázquez",
+      "Pablo Picasso",
+      "Joan Miró"
+    ],
+    "answer": "Pablo Picasso"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'La última cena'?",
+    "options": [
+      "Miguel Ángel",
+      "Leonardo da Vinci",
+      "Rafael",
+      "Tiziano"
+    ],
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista argentino creó personajes como Juanito Laguna?",
+    "options": [
+      "Xul Solar",
+      "Antonio Berni",
+      "Raúl Soldi",
+      "Pettoruti"
+    ],
+    "answer": "Antonio Berni"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor neerlandés se cortó parte de una oreja?",
+    "options": [
+      "Rembrandt",
+      "Vincent van Gogh",
+      "Vermeer",
+      "Mondrian"
+    ],
+    "answer": "Vincent van Gogh"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'Guernica'?",
+    "options": [
+      "Pablo Picasso",
+      "Salvador Dalí",
+      "Francisco Goya",
+      "Joan Miró"
+    ],
+    "answer": "Pablo Picasso"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista argentino creó un lenguaje y símbolos propios en sus pinturas místicas?",
+    "options": [
+      "Xul Solar",
+      "Quinquela Martín",
+      "Berni",
+      "Pettoruti"
+    ],
+    "answer": "Xul Solar"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'El grito'?",
+    "options": [
+      "Edvard Munch",
+      "Paul Gauguin",
+      "Claude Monet",
+      "Gustav Klimt"
+    ],
+    "answer": "Edvard Munch"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista pintó 'Las meninas'?",
+    "options": [
+      "Velázquez",
+      "Goya",
+      "El Greco",
+      "Murillo"
+    ],
+    "answer": "Velázquez"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor argentino está asociado al futurismo y a la obra 'El violinista'?",
+    "options": [
+      "Emilio Pettoruti",
+      "Raúl Soldi",
+      "Berni",
+      "Quinquela"
+    ],
+    "answer": "Emilio Pettoruti"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista austríaco pintó 'El beso'?",
+    "options": [
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Oskar Kokoschka",
+      "Kandinsky"
+    ],
+    "answer": "Gustav Klimt"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién esculpió 'El David' renacentista más famoso?",
+    "options": [
+      "Donatello",
+      "Miguel Ángel",
+      "Bernini",
+      "Rodin"
+    ],
+    "answer": "Miguel Ángel"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor impresionista pintó muchos cuadros de nenúfares?",
+    "options": [
+      "Claude Monet",
+      "Edgar Degas",
+      "Renoir",
+      "Manet"
+    ],
+    "answer": "Claude Monet"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué artista francés creó la escultura 'El pensador'?",
+    "options": [
+      "Rodin",
+      "Degas",
+      "Bourdelle",
+      "Maillol"
+    ],
+    "answer": "Rodin"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Quién pintó 'La joven de la perla'?",
+    "options": [
+      "Rembrandt",
+      "Johannes Vermeer",
+      "Van Gogh",
+      "Rubens"
+    ],
+    "answer": "Johannes Vermeer"
+  },
+  {
+    "category": "Arte",
+    "question": "¿Qué pintor español del siglo XVIII y XIX pintó 'El 3 de mayo de 1808'?",
+    "options": [
+      "Velázquez",
+      "Goya",
+      "Sorolla",
+      "Murillo"
+    ],
+    "answer": "Goya"
   }
 ]

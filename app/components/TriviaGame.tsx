@@ -208,10 +208,10 @@ export default function TriviaGame({ questions }: { questions: Question[] }) {
                         <MapPin className="w-12 h-12 text-white" />
                     </div>
                     <h1 className="intro-elem opacity-0 text-5xl md:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-blue-200 to-indigo-400 mb-4 tracking-tight">
-                        Trivia Argentina
+                        TriviaGG
                     </h1>
                     <p className="intro-elem opacity-0 text-slate-300 mb-10 text-lg md:text-xl max-w-md font-medium">
-                        Demostrá cuánto sabés sobre Argentina. Cultura, historia, geografía y más.
+                        Demostrá cuánto sabés sobre Cultura, historia, geografía y más!
                     </p>
                     <button
                         onClick={handleStart}
