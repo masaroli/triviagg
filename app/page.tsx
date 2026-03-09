@@ -3,7 +3,7 @@ import questionsData from '../public/data/questions.json';
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#050B14] text-slate-50 flex items-center justify-center p-4 selection:bg-cyan-500/30 overflow-hidden relative font-sans">
+    <main className="h-[100dvh] w-full bg-[#050B14] text-slate-50 flex items-center justify-center p-4 selection:bg-cyan-500/30 overflow-hidden relative font-sans">
 
       {/* Background ambient lighting */}
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-600/20 rounded-full blur-[120px] pointer-events-none" />
