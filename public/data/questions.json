@@ -1690,6 +1690,7 @@
     "difficulty": "fácil"
   },
   {
+    "id": 131,
     "category": "Arte",
     "question": "¿Quién pintó 'La noche estrellada'?",
     "options": [
@@ -1698,9 +1699,11 @@
       "Pablo Picasso",
       "Salvador Dalí"
     ],
-    "answer": "Vincent van Gogh"
+    "difficulty": "medio",
+    "correctAnswer": "Vincent van Gogh"
   },
   {
+    "id": 132,
     "category": "Arte",
     "question": "¿Qué pintor argentino creó la obra 'Manifestación'?",
     "options": [
@@ -1709,9 +1712,11 @@
       "Xul Solar",
       "Raúl Soldi"
     ],
-    "answer": "Antonio Berni"
+    "difficulty": "medio",
+    "correctAnswer": "Antonio Berni"
   },
   {
+    "id": 133,
     "category": "Arte",
     "question": "¿Quién pintó el techo de la Capilla Sixtina?",
     "options": [
@@ -1720,9 +1725,11 @@
       "Miguel Ángel",
       "Caravaggio"
     ],
-    "answer": "Miguel Ángel"
+    "difficulty": "medio",
+    "correctAnswer": "Miguel Ángel"
   },
   {
+    "id": 134,
     "category": "Arte",
     "question": "¿Qué artista argentino es famoso por pintar escenas del puerto de La Boca?",
     "options": [
@@ -1731,9 +1738,11 @@
       "Xul Solar",
       "Emilio Pettoruti"
     ],
-    "answer": "Benito Quinquela Martín"
+    "difficulty": "medio",
+    "correctAnswer": "Benito Quinquela Martín"
   },
   {
+    "id": 135,
     "category": "Arte",
     "question": "¿Quién pintó 'La persistencia de la memoria' (los relojes derretidos)?",
     "options": [
@@ -1742,9 +1751,11 @@
       "Joan Miró",
       "René Magritte"
     ],
-    "answer": "Salvador Dalí"
+    "difficulty": "medio",
+    "correctAnswer": "Salvador Dalí"
   },
   {
+    "id": 136,
     "category": "Arte",
     "question": "¿Qué pintor español es considerado uno de los creadores del cubismo?",
     "options": [
@@ -1753,9 +1764,11 @@
       "Pablo Picasso",
       "Joan Miró"
     ],
-    "answer": "Pablo Picasso"
+    "difficulty": "medio",
+    "correctAnswer": "Pablo Picasso"
   },
   {
+    "id": 137,
     "category": "Arte",
     "question": "¿Quién pintó 'La última cena'?",
     "options": [
@@ -1764,9 +1777,11 @@
       "Rafael",
       "Tiziano"
     ],
-    "answer": "Leonardo da Vinci"
+    "difficulty": "medio",
+    "correctAnswer": "Leonardo da Vinci"
   },
   {
+    "id": 138,
     "category": "Arte",
     "question": "¿Qué artista argentino creó personajes como Juanito Laguna?",
     "options": [
@@ -1775,9 +1790,11 @@
       "Raúl Soldi",
       "Pettoruti"
     ],
-    "answer": "Antonio Berni"
+    "difficulty": "dificil",
+    "correctAnswer": "Antonio Berni"
   },
   {
+    "id": 139,
     "category": "Arte",
     "question": "¿Qué pintor neerlandés se cortó parte de una oreja?",
     "options": [
@@ -1786,9 +1803,11 @@
       "Vermeer",
       "Mondrian"
     ],
-    "answer": "Vincent van Gogh"
+    "difficulty": "medio",
+    "correctAnswer": "Vincent van Gogh"
   },
   {
+    "id": 140,
     "category": "Arte",
     "question": "¿Quién pintó 'Guernica'?",
     "options": [
@@ -1797,9 +1816,11 @@
       "Francisco Goya",
       "Joan Miró"
     ],
-    "answer": "Pablo Picasso"
+    "difficulty": "medio",
+    "correctAnswer": "Pablo Picasso"
   },
   {
+    "id": 141,
     "category": "Arte",
     "question": "¿Qué artista argentino creó un lenguaje y símbolos propios en sus pinturas místicas?",
     "options": [
@@ -1808,9 +1829,11 @@
       "Berni",
       "Pettoruti"
     ],
-    "answer": "Xul Solar"
+    "difficulty": "dificil",
+    "correctAnswer": "Xul Solar"
   },
   {
+    "id": 142,
     "category": "Arte",
     "question": "¿Quién pintó 'El grito'?",
     "options": [
@@ -1819,9 +1842,11 @@
       "Claude Monet",
       "Gustav Klimt"
     ],
-    "answer": "Edvard Munch"
+    "difficulty": "medio",
+    "correctAnswer": "Edvard Munch"
   },
   {
+    "id": 143,
     "category": "Arte",
     "question": "¿Qué artista pintó 'Las meninas'?",
     "options": [
@@ -1830,9 +1855,11 @@
       "El Greco",
       "Murillo"
     ],
-    "answer": "Velázquez"
+    "difficulty": "medio",
+    "correctAnswer": "Velázquez"
   },
   {
+    "id": 144,
     "category": "Arte",
     "question": "¿Qué pintor argentino está asociado al futurismo y a la obra 'El violinista'?",
     "options": [
@@ -1841,9 +1868,11 @@
       "Berni",
       "Quinquela"
     ],
-    "answer": "Emilio Pettoruti"
+    "difficulty": "difícil",
+    "correctAnswer": "Emilio Pettoruti"
   },
   {
+    "id": 145,
     "category": "Arte",
     "question": "¿Qué artista austríaco pintó 'El beso'?",
     "options": [
@@ -1852,9 +1881,11 @@
       "Oskar Kokoschka",
       "Kandinsky"
     ],
-    "answer": "Gustav Klimt"
+    "difficulty": "difícil",
+    "correctAnswer": "Gustav Klimt"
   },
   {
+    "id": 146,
     "category": "Arte",
     "question": "¿Quién esculpió 'El David' renacentista más famoso?",
     "options": [
@@ -1863,9 +1894,11 @@
       "Bernini",
       "Rodin"
     ],
-    "answer": "Miguel Ángel"
+    "difficulty": "difícil",
+    "correctAnswer": "Miguel Ángel"
   },
   {
+    "id": 147,
     "category": "Arte",
     "question": "¿Qué pintor impresionista pintó muchos cuadros de nenúfares?",
     "options": [
@@ -1874,9 +1907,11 @@
       "Renoir",
       "Manet"
     ],
-    "answer": "Claude Monet"
+    "difficulty": "difícil",
+    "correctAnswer": "Claude Monet"
   },
   {
+    "id": 148,
     "category": "Arte",
     "question": "¿Qué artista francés creó la escultura 'El pensador'?",
     "options": [
@@ -1885,9 +1920,11 @@
       "Bourdelle",
       "Maillol"
     ],
-    "answer": "Rodin"
+    "difficulty": "difícil",
+    "correctAnswer": "Rodin"
   },
   {
+    "id": 149,
     "category": "Arte",
     "question": "¿Quién pintó 'La joven de la perla'?",
     "options": [
@@ -1896,9 +1933,11 @@
       "Van Gogh",
       "Rubens"
     ],
-    "answer": "Johannes Vermeer"
+    "difficulty": "difícil",
+    "correctAnswer": "Johannes Vermeer"
   },
   {
+    "id": 150,
     "category": "Arte",
     "question": "¿Qué pintor español del siglo XVIII y XIX pintó 'El 3 de mayo de 1808'?",
     "options": [
@@ -1907,6 +1946,7 @@
       "Sorolla",
       "Murillo"
     ],
-    "answer": "Goya"
+    "difficulty": "difícil",
+    "correctAnswer": "Goya"
   }
 ]
