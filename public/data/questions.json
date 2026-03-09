@@ -1,0 +1,1302 @@
+[
+  {
+    "id": 1,
+    "category": "Deportes",
+    "question": "¿En qué años ganó la selección argentina la Copa Mundial de la FIFA?",
+    "options": [
+      "1978, 1986 y 2022",
+      "1978, 1990 y 2022",
+      "1930, 1978 y 1986",
+      "1986, 1990 y 2014"
+    ],
+    "correctAnswer": "1978, 1986 y 2022",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 2,
+    "category": "Geografía",
+    "question": "¿Cuál es el pico más alto de Argentina?",
+    "options": [
+      "Monte Pissis",
+      "Cerro Bonete",
+      "Aconcagua",
+      "Ojos del Salado"
+    ],
+    "correctAnswer": "Aconcagua",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 3,
+    "category": "Historia",
+    "question": "¿En qué año se declaró la Independencia de la República Argentina?",
+    "options": [
+      "1820",
+      "1853",
+      "1816",
+      "1810"
+    ],
+    "correctAnswer": "1816",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 4,
+    "category": "Geografía",
+    "question": "¿Qué provincia es conocida como 'El Jardín de la República'?",
+    "options": [
+      "Tucumán",
+      "Salta",
+      "Mendoza",
+      "Córdoba"
+    ],
+    "correctAnswer": "Tucumán",
+    "difficulty": "medio"
+  },
+  {
+    "id": 5,
+    "category": "Cultura",
+    "question": "¿Quién escribió la famosa obra literaria 'El Aleph'?",
+    "options": [
+      "Julio Cortázar",
+      "Adolfo Bioy Casares",
+      "Ernesto Sabato",
+      "Jorge Luis Borges"
+    ],
+    "correctAnswer": "Jorge Luis Borges",
+    "difficulty": "medio"
+  },
+  {
+    "id": 6,
+    "category": "Historia",
+    "question": "¿Qué presidente argentino promulgó la Ley 13.010, estableciendo el sufragio femenino a nivel nacional?",
+    "options": [
+      "Hipólito Yrigoyen",
+      "Raúl Alfonsín",
+      "Juan Domingo Perón",
+      "Arturo Frondizi"
+    ],
+    "correctAnswer": "Juan Domingo Perón",
+    "difficulty": "medio"
+  },
+  {
+    "id": 7,
+    "category": "Geografía",
+    "question": "¿Cuál es el río más largo que atraviesa el territorio de Argentina?",
+    "options": [
+      "Río Colorado",
+      "Río Paraná",
+      "Río Uruguay",
+      "Río de la Plata"
+    ],
+    "correctAnswer": "Río Paraná",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 8,
+    "category": "Gastronomía",
+    "question": "¿Cuál de estas opciones es considerada la infusión nacional de Argentina?",
+    "options": [
+      "Café con leche",
+      "Mate",
+      "Tereré",
+      "Té negro"
+    ],
+    "correctAnswer": "Mate",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 9,
+    "category": "Entretenimiento",
+    "question": "¿Qué película argentina ganó el Premio Óscar a la Mejor Película de Habla no Inglesa en el año 2010?",
+    "options": [
+      "El secreto de sus ojos",
+      "La historia oficial",
+      "Nueve reinas",
+      "Relatos salvajes"
+    ],
+    "correctAnswer": "El secreto de sus ojos",
+    "difficulty": "medio"
+  },
+  {
+    "id": 10,
+    "category": "Economía",
+    "question": "¿Cuál es la moneda de curso legal vigente en el país desde 1992?",
+    "options": [
+      "Peso argentino",
+      "Austral",
+      "Peso ley",
+      "Peso moneda nacional"
+    ],
+    "correctAnswer": "Peso argentino",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 11,
+    "category": "Ciencia",
+    "question": "¿Quién fue el primer científico argentino en recibir un Premio Nobel, obtenido en 1947?",
+    "options": [
+      "Bernardo Houssay",
+      "César Milstein",
+      "René Favaloro",
+      "Luis Federico Leloir"
+    ],
+    "correctAnswer": "Bernardo Houssay",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 12,
+    "category": "Música",
+    "question": "¿A quién se lo conoce con el apodo de 'El Zorzal Criollo'?",
+    "options": [
+      "Carlos Gardel",
+      "Aníbal Troilo",
+      "Astor Piazzolla",
+      "Julio Sosa"
+    ],
+    "correctAnswer": "Carlos Gardel",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 13,
+    "category": "Música",
+    "question": "¿Qué icónica banda de rock fundó y lideró Gustavo Cerati?",
+    "options": [
+      "Serú Girán",
+      "Sumo",
+      "Patricio Rey y sus Redonditos de Ricota",
+      "Soda Stereo"
+    ],
+    "correctAnswer": "Soda Stereo",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 14,
+    "category": "Deportes",
+    "question": "¿A qué histórico equipo de fútbol argentino se lo suele apodar 'El Millonario'?",
+    "options": [
+      "Independiente",
+      "Boca Juniors",
+      "Racing Club",
+      "River Plate"
+    ],
+    "correctAnswer": "River Plate",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 15,
+    "category": "Geografía",
+    "question": "¿En qué provincia se encuentra ubicado el famoso Glaciar Perito Moreno?",
+    "options": [
+      "Chubut",
+      "Neuquén",
+      "Tierra del Fuego",
+      "Santa Cruz"
+    ],
+    "correctAnswer": "Santa Cruz",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 16,
+    "category": "Deportes",
+    "question": "¿Qué deportista argentino es apodado 'La Pulga'?",
+    "options": [
+      "Juan Martín del Potro",
+      "Emanuel Ginóbili",
+      "Diego Maradona",
+      "Lionel Messi"
+    ],
+    "correctAnswer": "Lionel Messi",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 17,
+    "category": "Gastronomía",
+    "question": "¿Qué postre argentino tradicional consiste en dos galletas unidas por dulce de leche y bañadas en chocolate o azúcar?",
+    "options": [
+      "Churros",
+      "Rogel",
+      "Vigilante",
+      "Alfajor"
+    ],
+    "correctAnswer": "Alfajor",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 18,
+    "category": "Historia",
+    "question": "¿Qué nombre recibe la Revolución de mayo de 1810 donde se formó el Primer Gobierno Patrio?",
+    "options": [
+      "Revolución de Mayo",
+      "Grito de Asencio",
+      "Guerra Gaucha",
+      "Éxodo Jujeño"
+    ],
+    "correctAnswer": "Revolución de Mayo",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 19,
+    "category": "Cultura",
+    "question": "¿Qué dibujante y humorista gráfico argentino creó al icónico personaje 'Mafalda'?",
+    "options": [
+      "Quino",
+      "Fontanarrosa",
+      "Nik",
+      "Liniers"
+    ],
+    "correctAnswer": "Quino",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 20,
+    "category": "Turismo",
+    "question": "¿En qué parque nacional se encuentran las Cataratas del Iguazú?",
+    "options": [
+      "Parque Nacional Nahuel Huapi",
+      "Parque Nacional Los Glaciares",
+      "Parque Nacional Talampaya",
+      "Parque Nacional Iguazú"
+    ],
+    "correctAnswer": "Parque Nacional Iguazú",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 21,
+    "category": "General",
+    "question": "¿Cuántos colores tiene el arcoíris?",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "7",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 22,
+    "category": "General",
+    "question": "¿Qué instrumento toca Charly García principalmente?",
+    "options": [
+      "Piano / Teclado",
+      "Bajo",
+      "Trompeta",
+      "Batería"
+    ],
+    "correctAnswer": "Piano / Teclado",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 23,
+    "category": "Geografía",
+    "question": "¿Con cuántos países limita Argentina?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "medio"
+  },
+  {
+    "id": 24,
+    "category": "Deportes",
+    "question": "¿Qué tenista argentino ganó el US Open en 2009?",
+    "options": [
+      "David Nalbandian",
+      "Gastón Gaudio",
+      "Guillermo Coria",
+      "Juan Martín del Potro"
+    ],
+    "correctAnswer": "Juan Martín del Potro",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 25,
+    "category": "Entretenimiento",
+    "question": "¿Quién fue la mítica conductora de los 'Almuerzos' en la televisión argentina?",
+    "options": [
+      "Cris Morena",
+      "Mirtha Legrand",
+      "Susana Giménez",
+      "Moria Casán"
+    ],
+    "correctAnswer": "Mirtha Legrand",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 26,
+    "category": "Historia",
+    "question": "¿Cómo se llama el estrecho que separa Tierra del Fuego del continente Antártico?",
+    "options": [
+      "Pasaje de Drake",
+      "Estrecho de Magallanes",
+      "Canal Beagle",
+      "Estrecho de San Vicente"
+    ],
+    "correctAnswer": "Pasaje de Drake",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 27,
+    "category": "Arte",
+    "question": "¿Qué artista pintó 'La Mona Lisa'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Miguel Ángel",
+      "Vincent van Gogh"
+    ],
+    "correctAnswer": "Leonardo da Vinci",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 28,
+    "category": "Deportes",
+    "question": "¿Qué basquetbolista argentino brilló con el número 20 en los San Antonio Spurs?",
+    "options": [
+      "Fabricio Oberto",
+      "Luis Scola",
+      "Emanuel Ginóbili",
+      "Andrés Nocioni"
+    ],
+    "correctAnswer": "Emanuel Ginóbili",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 29,
+    "category": "Geografía",
+    "question": "¿Cuál es el océano más grande del mundo?",
+    "options": [
+      "Océano Atlántico",
+      "Océano Pacífico",
+      "Océano Índico",
+      "Océano Ártico"
+    ],
+    "correctAnswer": "Océano Pacífico",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 30,
+    "category": "Ciencia",
+    "question": "¿Cuál es el símbolo químico del agua?",
+    "options": [
+      "H2O",
+      "HO",
+      "CO2",
+      "O2"
+    ],
+    "correctAnswer": "H2O",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 31,
+    "category": "Historia",
+    "question": "¿Quién fue el creador de la bandera argentina?",
+    "options": [
+      "Domingo Faustino Sarmiento",
+      "José de San Martín",
+      "Manuel Belgrano",
+      "Mariano Moreno"
+    ],
+    "correctAnswer": "Manuel Belgrano",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 32,
+    "category": "Geografía",
+    "question": "¿Cuál es la capital de la provincia de Buenos Aires?",
+    "options": [
+      "Bahía Blanca",
+      "Ciudad Autónoma de Buenos Aires",
+      "Mar del Plata",
+      "La Plata"
+    ],
+    "correctAnswer": "La Plata",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 33,
+    "category": "Música",
+    "question": "¿Qué famoso cantante argentino falleció trágicamente en un accidente en el año 2000 y era conocido como 'El Potro'?",
+    "options": [
+      "Rodrigo Bueno",
+      "Gilda",
+      "Walter Olmos",
+      "Leo Mattioli"
+    ],
+    "correctAnswer": "Rodrigo Bueno",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 34,
+    "category": "Cultura",
+    "question": "¿Qué popular juego de naipes español es extremadamente famoso en Argentina, jugado con envido y truco?",
+    "options": [
+      "Truco",
+      "Chinchón",
+      "Escoba de 15",
+      "Casita Robada"
+    ],
+    "correctAnswer": "Truco",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 35,
+    "category": "Entretenimiento",
+    "question": "¿Cómo se llamaba el personaje de Guillermo Francella en la serie 'Casados con Hijos'?",
+    "options": [
+      "Moni Argento",
+      "Pepe Argento",
+      "Dardo Fuseneco",
+      "Coki Argento"
+    ],
+    "correctAnswer": "Pepe Argento",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 36,
+    "category": "Geografía",
+    "question": "¿Cuál es el país más grande del mundo por superficie?",
+    "options": [
+      "Estados Unidos",
+      "China",
+      "Canadá",
+      "Rusia"
+    ],
+    "correctAnswer": "Rusia",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 37,
+    "category": "Ciencia",
+    "question": "¿Cuál es el planeta más cercano al Sol?",
+    "options": [
+      "Marte",
+      "Tierra",
+      "Venus",
+      "Mercurio"
+    ],
+    "correctAnswer": "Mercurio",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 38,
+    "category": "Literatura",
+    "question": "¿En qué novela de Gabriel García Márquez la familia Buendía vive en Macondo?",
+    "options": [
+      "El amor en los tiempos del cólera",
+      "Cien años de soledad",
+      "Relato de un náufrago",
+      "Crónica de una muerte anunciada"
+    ],
+    "correctAnswer": "Cien años de soledad",
+    "difficulty": "medio"
+  },
+  {
+    "id": 39,
+    "category": "Deportes",
+    "question": "¿En qué club debutó profesionalmente Diego Armando Maradona?",
+    "options": [
+      "Napoli",
+      "Newell's Old Boys",
+      "Boca Juniors",
+      "Argentinos Juniors"
+    ],
+    "correctAnswer": "Argentinos Juniors",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 40,
+    "category": "Historia",
+    "question": "¿En qué año cruzó San Martín la Cordillera de los Andes?",
+    "options": [
+      "1814",
+      "1817",
+      "1820",
+      "1810"
+    ],
+    "correctAnswer": "1817",
+    "difficulty": "medio"
+  },
+  {
+    "id": 41,
+    "category": "Gastronomía",
+    "question": "¿Qué corte de carne vacuno, muy fino y tierno, es cortado longitudinalmente para prepararlo usualmente a la parrilla en Argentina?",
+    "options": [
+      "Entraña",
+      "Matambre",
+      "Bife de Chorizo",
+      "Asado de tira"
+    ],
+    "correctAnswer": "Entraña",
+    "difficulty": "medio"
+  },
+  {
+    "id": 42,
+    "category": "Música",
+    "question": "¿De qué barrio porteño eran originarios Los Auténticos Decadentes (y parte de su mística)?",
+    "options": [
+      "Palermo",
+      "Caballito",
+      "Almagro / La Boca",
+      "Belgrano"
+    ],
+    "correctAnswer": "Almagro / La Boca",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 43,
+    "category": "General",
+    "question": "¿Cuántos días tiene un año bisiesto?",
+    "options": [
+      "366",
+      "365",
+      "364",
+      "367"
+    ],
+    "correctAnswer": "366",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 44,
+    "category": "Geografía",
+    "question": "¿A qué provincia pertenece la ciudad de San Carlos de Bariloche?",
+    "options": [
+      "Río Negro",
+      "Neuquén",
+      "Santa Cruz",
+      "Chubut"
+    ],
+    "correctAnswer": "Río Negro",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 45,
+    "category": "Cultura",
+    "question": "¿Cómo se llama el gaucho protagonista del poema épico nacional de José Hernández?",
+    "options": [
+      "Don Segundo Sombra",
+      "Juan Moreira",
+      "Martín Fierro",
+      "Gauchito Gil"
+    ],
+    "correctAnswer": "Martín Fierro",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 46,
+    "category": "Deportes",
+    "question": "¿Cuántos mundiales de fútbol tiene Brasil?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 47,
+    "category": "General",
+    "question": "¿Qué gas respiran las plantas para realizar la fotosíntesis?",
+    "options": [
+      "Oxígeno",
+      "Dióxido de carbono",
+      "Nitrógeno",
+      "Helio"
+    ],
+    "correctAnswer": "Dióxido de carbono",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 48,
+    "category": "Geografía",
+    "question": "¿Cuál es el idioma más hablado en el mundo (por hablantes nativos)?",
+    "options": [
+      "Inglés",
+      "Español",
+      "Chino Mandarín",
+      "Hindi"
+    ],
+    "correctAnswer": "Chino Mandarín",
+    "difficulty": "medio"
+  },
+  {
+    "id": 49,
+    "category": "Cultura",
+    "question": "¿Qué actor argentino es famoso por su frase '¡Qué lo parió!' en su personaje de Minguito?",
+    "options": [
+      "Juan Carlos Altavista",
+      "Alberto Olmedo",
+      "Tato Bores",
+      "Jorge Porcel"
+    ],
+    "correctAnswer": "Juan Carlos Altavista",
+    "difficulty": "medio"
+  },
+  {
+    "id": 50,
+    "category": "Música",
+    "question": "¿Qué cantora argentina es conocida mundialmente como 'La voz de América Latina'?",
+    "options": [
+      "María Elena Walsh",
+      "Tita Merello",
+      "Valeria Lynch",
+      "Mercedes Sosa"
+    ],
+    "correctAnswer": "Mercedes Sosa",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 51,
+    "category": "Entretenimiento",
+    "question": "¿Quién conduce actualmente el exitoso programa 'MasterChef Argentina' (Edición 2023)?",
+    "options": [
+      "Marley",
+      "Paula Chaves",
+      "Santiago del Moro",
+      "Wanda Nara"
+    ],
+    "correctAnswer": "Wanda Nara",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 52,
+    "category": "Ciencia",
+    "question": "¿Quién formuló la teoría de la relatividad (E=mc²)?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Nikola Tesla"
+    ],
+    "correctAnswer": "Albert Einstein",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 53,
+    "category": "Historia",
+    "question": "¿En qué fecha se conmemora el Día Nacional de la Memoria por la Verdad y la Justicia en Argentina?",
+    "options": [
+      "9 de Julio",
+      "24 de Marzo",
+      "2 de Abril",
+      "25 de Mayo"
+    ],
+    "correctAnswer": "24 de Marzo",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 54,
+    "category": "Geografía",
+    "question": "¿Cuál es el río más largo del mundo?",
+    "options": [
+      "Nilo",
+      "Amazonas",
+      "Misisipi",
+      "Yangtsé"
+    ],
+    "correctAnswer": "Amazonas",
+    "difficulty": "medio"
+  },
+  {
+    "id": 55,
+    "category": "Deportes",
+    "question": "¿Qué piloto argentino de Fórmula 1 fue cinco veces campeón del mundo?",
+    "options": [
+      "Juan Manuel Fangio",
+      "Carlos Reutemann",
+      "Froilán González",
+      "Gastón Mazzacane"
+    ],
+    "correctAnswer": "Juan Manuel Fangio",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 56,
+    "category": "Historia",
+    "question": "¿Quién fue el Primer Presidente constitucional de la historia argentina?",
+    "options": [
+      "Bernardino Rivadavia",
+      "Julio Argentino Roca",
+      "Justo José de Urquiza",
+      "Bartolomé Mitre"
+    ],
+    "correctAnswer": "Bernardino Rivadavia",
+    "difficulty": "medio"
+  },
+  {
+    "id": 57,
+    "category": "Cultura",
+    "question": "¿A quién se le atribuye la frase 'Solo sé que no sé nada'?",
+    "options": [
+      "Descartes",
+      "Aristóteles",
+      "Platón",
+      "Sócrates"
+    ],
+    "correctAnswer": "Sócrates",
+    "difficulty": "medio"
+  },
+  {
+    "id": 58,
+    "category": "Música",
+    "question": "¿Cuál es el verdadero nombre de Fito Páez?",
+    "options": [
+      "Federico Páez",
+      "Facundo Páez",
+      "Rodolfo Páez",
+      "Fernando Páez"
+    ],
+    "correctAnswer": "Rodolfo Páez",
+    "difficulty": "medio"
+  },
+  {
+    "id": 59,
+    "category": "Ciencia",
+    "question": "¿Qué órgano del cuerpo humano produce la insulina?",
+    "options": [
+      "Riñón",
+      "Hígado",
+      "Estómago",
+      "Páncreas"
+    ],
+    "correctAnswer": "Páncreas",
+    "difficulty": "medio"
+  },
+  {
+    "id": 60,
+    "category": "Entretenimiento",
+    "question": "¿Qué animal es el clásico logo del programa CQC (Caiga Quien Caiga)?",
+    "options": [
+      "Una hormiga",
+      "Una abeja",
+      "Un escarabajo",
+      "Una mosca"
+    ],
+    "correctAnswer": "Una mosca",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 61,
+    "category": "Gastronomía",
+    "question": "¿Qué provincia es tradicionalmente famosa por sus empanadas fritas o al horno más jugosas, fritas en grasa de pella?",
+    "options": [
+      "Mendoza",
+      "Tucumán",
+      "Buenos Aires",
+      "Córdoba"
+    ],
+    "correctAnswer": "Tucumán",
+    "difficulty": "medio"
+  },
+  {
+    "id": 62,
+    "category": "Geografía",
+    "question": "¿Cómo se llama el punto más austral de Argentina?",
+    "options": [
+      "Cabo Vírgenes",
+      "Ushuaia",
+      "Cabo San Pío",
+      "Punta Dungeness"
+    ],
+    "correctAnswer": "Cabo San Pío",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 63,
+    "category": "Historia",
+    "question": "¿En qué provincia nació José de San Martín?",
+    "options": [
+      "Corrientes",
+      "Mendoza",
+      "Buenos Aires",
+      "San Juan"
+    ],
+    "correctAnswer": "Corrientes",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 64,
+    "category": "Deportes",
+    "question": "¿Qué deporte jugaba Gabriela Sabatini?",
+    "options": [
+      "Básquet",
+      "Hockey",
+      "Tenis",
+      "Vóley"
+    ],
+    "correctAnswer": "Tenis",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 65,
+    "category": "Arte",
+    "question": "¿Qué escultor creó 'El David'?",
+    "options": [
+      "Leonardo da Vinci",
+      "Miguel Ángel",
+      "Donatello",
+      "Rafael"
+    ],
+    "correctAnswer": "Miguel Ángel",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 66,
+    "category": "Geografía",
+    "question": "¿En qué país se encuentra la famosa Torre de Pisa?",
+    "options": [
+      "Francia",
+      "España",
+      "Italia",
+      "Grecia"
+    ],
+    "correctAnswer": "Italia",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 67,
+    "category": "Cultura",
+    "question": "¿Qué premio Nobel de la Paz ganó un argentino en 1980?",
+    "options": [
+      "René Favaloro",
+      "Bernardo Houssay",
+      "Carlos Saavedra Lamas",
+      "Adolfo Pérez Esquivel"
+    ],
+    "correctAnswer": "Adolfo Pérez Esquivel",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 68,
+    "category": "General",
+    "question": "¿Cuál es el metal más caro del mundo?",
+    "options": [
+      "Rodio",
+      "Oro",
+      "Platino",
+      "Plata"
+    ],
+    "correctAnswer": "Rodio",
+    "difficulty": "difícil"
+  },
+  {
+    "id": 69,
+    "category": "Geografía",
+    "question": "¿Cuál es la provincia más pequeña de Argentina?",
+    "options": [
+      "Tucumán",
+      "Tierra del Fuego",
+      "Jujuy",
+      "Misiones"
+    ],
+    "correctAnswer": "Tucumán",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 70,
+    "category": "Deportes",
+    "question": "¿Contra qué país jugó Argentina la final del Mundial de Qatar 2022?",
+    "options": [
+      "Países Bajos",
+      "Croacia",
+      "Alemania",
+      "Francia"
+    ],
+    "correctAnswer": "Francia",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 71,
+    "category": "Entretenimiento",
+    "question": "¿Quién fue el histórico conductor del programa 'El Perro del Millón' u 'Odisea' en los 90s/2000?",
+    "options": [
+      "Marley",
+      "Julián Weich",
+      "Leo Montero",
+      "Guido Kaczka"
+    ],
+    "correctAnswer": "Marley",
+    "difficulty": "medio"
+  },
+  {
+    "id": 72,
+    "category": "Música",
+    "question": "¿Qué género musical es autóctono de Córdoba y popularizado a nivel nacional por 'La Mona' Jiménez?",
+    "options": [
+      "Cuarteto",
+      "Cumbia",
+      "Chamamé",
+      "Folklore"
+    ],
+    "correctAnswer": "Cuarteto",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 73,
+    "category": "Ciencia",
+    "question": "¿Qué hueso es el más largo del cuerpo humano?",
+    "options": [
+      "Peroné",
+      "Fémur",
+      "Tibia",
+      "Húmero"
+    ],
+    "correctAnswer": "Fémur",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 74,
+    "category": "Deportes",
+    "question": "¿A qué denominan 'Las Leonas' en Argentina?",
+    "options": [
+      "Selección de Rugby Femenino",
+      "Selección de Hockey Femenino",
+      "Selección de Vóley Femenino",
+      "Selección de Fútbol Femenino"
+    ],
+    "correctAnswer": "Selección de Hockey Femenino",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 75,
+    "category": "Deportes",
+    "question": "¿Cómo se llama el trofeo que se le entrega al campeón de la Copa Libertadores de América?",
+    "options": [
+      "Copa Sudamericana",
+      "Copa Libertadores",
+      "Copa Intercontinental",
+      "Recopa Sudamericana"
+    ],
+    "correctAnswer": "Copa Libertadores",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 76,
+    "category": "Historia",
+    "question": "¿En qué continente ocurrió la Guerra de los Cien Años?",
+    "options": [
+      "África",
+      "América",
+      "Asia",
+      "Europa"
+    ],
+    "correctAnswer": "Europa",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 77,
+    "category": "Geografía",
+    "question": "¿Cuál es el país más pequeño del mundo?",
+    "options": [
+      "Ciudad del Vaticano",
+      "Liechtenstein",
+      "Mónaco",
+      "San Marino"
+    ],
+    "correctAnswer": "Ciudad del Vaticano",
+    "difficulty": "medio"
+  },
+  {
+    "id": 78,
+    "category": "Cultura",
+    "question": "¿Qué actor es conocido por interpretar a 'Harry Potter'?",
+    "options": [
+      "Rupert Grint",
+      "Daniel Radcliffe",
+      "Tom Holland",
+      "Elijah Wood"
+    ],
+    "correctAnswer": "Daniel Radcliffe",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 79,
+    "category": "Música",
+    "question": "¿Qué mítico festival de rock y cultura argentino se celebra anualmente en Córdoba?",
+    "options": [
+      "Cosquín Rock",
+      "Quilmes Rock",
+      "Pepsi Music",
+      "Lollapalooza Argentina"
+    ],
+    "correctAnswer": "Cosquín Rock",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 80,
+    "category": "Geografía",
+    "question": "¿En qué continente se encuentra Egipto?",
+    "options": [
+      "África",
+      "Asia",
+      "Europa",
+      "Oceanía"
+    ],
+    "correctAnswer": "África",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 81,
+    "category": "Gastronomía",
+    "question": "¿De qué está hecho principalmente el dulce de leche?",
+    "options": [
+      "Caramelo y Crema",
+      "Leche y Azúcar",
+      "Cacao y Azúcar",
+      "Agua y Azúcar"
+    ],
+    "correctAnswer": "Leche y Azúcar",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 82,
+    "category": "Historia",
+    "question": "¿Quíen es considerado el 'Padre del Aula' en Argentina?",
+    "options": [
+      "Domingo Faustino Sarmiento",
+      "Juana Manso",
+      "Julio Argentino Roca",
+      "Nicolás Avellaneda"
+    ],
+    "correctAnswer": "Domingo Faustino Sarmiento",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 83,
+    "category": "Geografía",
+    "question": "¿Cuál es el desierto más grande del mundo (no polar)?",
+    "options": [
+      "Gobi",
+      "Atacama",
+      "Sahara",
+      "Kalahari"
+    ],
+    "correctAnswer": "Sahara",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 84,
+    "category": "General",
+    "question": "¿Con qué pieza de ajedrez se puede saltar sobre otras?",
+    "options": [
+      "Caballo",
+      "Alfil",
+      "Torre",
+      "Reina"
+    ],
+    "correctAnswer": "Caballo",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 85,
+    "category": "Ciencia",
+    "question": "¿A qué temperatura hierve el agua a nivel del mar en grados Celsius?",
+    "options": [
+      "100",
+      "0",
+      "50",
+      "90"
+    ],
+    "correctAnswer": "100",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 86,
+    "category": "Entretenimiento",
+    "question": "¿Quién condujo históricamente el programa de bloopers y videos divertidos llamado 'VideoMatch'?",
+    "options": [
+      "Guido Kaczka",
+      "Marcelo Tinelli",
+      "Mario Pergolini",
+      "Julián Weich"
+    ],
+    "correctAnswer": "Marcelo Tinelli",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 87,
+    "category": "Música",
+    "question": "¿A quién pertenece el clásico álbum de rock nacional 'El amor después del amor'?",
+    "options": [
+      "Luis Alberto Spinetta",
+      "Fito Páez",
+      "Charly García",
+      "Andrés Calamaro"
+    ],
+    "correctAnswer": "Fito Páez",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 88,
+    "category": "Cultura",
+    "question": "¿Qué es 'El Eternauta'?",
+    "options": [
+      "Un libro de poesía",
+      "Una película policial",
+      "Una historieta de ciencia ficción",
+      "Una pintura famosa"
+    ],
+    "correctAnswer": "Una historieta de ciencia ficción",
+    "difficulty": "medio"
+  },
+  {
+    "id": 89,
+    "category": "Deportes",
+    "question": "¿Cuántos jugadores tiene un equipo de básquet en la cancha?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "correctAnswer": "5",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 90,
+    "category": "Historia",
+    "question": "¿En qué año se produjo la Guerra de Malvinas?",
+    "options": [
+      "1983",
+      "1982",
+      "1978",
+      "1976"
+    ],
+    "correctAnswer": "1982",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 91,
+    "category": "Geografía",
+    "question": "¿Cuál es la moneda de Japón?",
+    "options": [
+      "Won",
+      "Yuan",
+      "Yen",
+      "Rupia"
+    ],
+    "correctAnswer": "Yen",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 92,
+    "category": "Ciencia",
+    "question": "¿Cuál es el único mamífero capaz de volar verdaderamente?",
+    "options": [
+      "Avestruz",
+      "Ardilla voladora",
+      "Murciélago",
+      "Pingüino"
+    ],
+    "correctAnswer": "Murciélago",
+    "difficulty": "medio"
+  },
+  {
+    "id": 93,
+    "category": "Entretenimiento",
+    "question": "¿Quién es el autor de la saga literaria 'Harry Potter'?",
+    "options": [
+      "J.R.R. Tolkien",
+      "C.S. Lewis",
+      "George R.R. Martin",
+      "J.K. Rowling"
+    ],
+    "correctAnswer": "J.K. Rowling",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 94,
+    "category": "Deportes",
+    "question": "¿Cómo se le llama comúnmente en Argentina a los seguidores fieles de Estudiantes de La Plata?",
+    "options": [
+      "Pincharratas",
+      "Sabaleros",
+      "Tatengues",
+      "Triperos"
+    ],
+    "correctAnswer": "Pincharratas",
+    "difficulty": "medio"
+  },
+  {
+    "id": 95,
+    "category": "Historia",
+    "question": "¿De qué imperio fue parte cleopatra?",
+    "options": [
+      "Imperio Persa",
+      "Imperio Griego",
+      "Imperio Romano",
+      "Imperio Ptolemaico (Egipto)"
+    ],
+    "correctAnswer": "Imperio Ptolemaico (Egipto)",
+    "difficulty": "medio"
+  },
+  {
+    "id": 96,
+    "category": "Música",
+    "question": "¿Qué instrumento tocaba Astor Piazzolla?",
+    "options": [
+      "Guitarra",
+      "Piano",
+      "Bandoneón",
+      "Violín"
+    ],
+    "correctAnswer": "Bandoneón",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 97,
+    "category": "Gastronomía",
+    "question": "¿Qué clásico aperitivo a base de hierbas es frecuentemente mezclado con bebida cola en Argentina?",
+    "options": [
+      "Campari",
+      "Gancia",
+      "Cinzano",
+      "Fernet"
+    ],
+    "correctAnswer": "Fernet",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 98,
+    "category": "Arte",
+    "question": "¿En qué ciudad se encuentra el famoso Museo de Louvre?",
+    "options": [
+      "Madrid",
+      "Londres",
+      "Roma",
+      "París"
+    ],
+    "correctAnswer": "París",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 99,
+    "category": "Ciencia",
+    "question": "¿Qué pigmento da el color verde a las plantas?",
+    "options": [
+      "Clorofila",
+      "Caroteno",
+      "Antocianina",
+      "Melanina"
+    ],
+    "correctAnswer": "Clorofila",
+    "difficulty": "fácil"
+  },
+  {
+    "id": 100,
+    "category": "Cultura",
+    "question": "¿Qué palabra en lunfardo significa 'amigo' o 'compañero'?",
+    "options": [
+      "Laburo",
+      "Mina",
+      "Pibe",
+      "Yunta / Compinche"
+    ],
+    "correctAnswer": "Yunta / Compinche",
+    "difficulty": "medio"
+  }
+]
