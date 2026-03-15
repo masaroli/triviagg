@@ -1,0 +1,142 @@
+[
+    {
+        "id": 0,
+        "category": "Adivinanza",
+        "question": "Es una planta espinosa o un sistema de cierre de prendas",
+        "options": [],
+        "correctAnswer": "Abrojo",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_b_o_o"
+    },
+    {
+        "id": 1,
+        "category": "Adivinanza",
+        "question": "Es una sustancia que alivia, suaviza o calma",
+        "options": [],
+        "correctAnswer": "Balzamo",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_a_z_m_"
+    },
+    {
+        "id": 2,
+        "category": "Adivinanza",
+        "question": "Es una sustancia que alivia, suaviza o calma",
+        "options": [],
+        "correctAnswer": "Balzamo",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_a_z_m_"
+    },
+    {
+        "id": 3,
+        "category": "Adivinanza",
+        "question": "Es una cavidad grande y profunda bajo la tierra",
+        "options": [],
+        "correctAnswer": "Caverna",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_a_e_a_a"
+    },
+    {
+        "id": 4,
+        "category": "Adivinanza",
+        "question": "La basura de la compu se va a la papelera de...",
+        "options": [],
+        "correctAnswer": "Reciclaje",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_e_i_a_e"
+    },
+    {
+        "id": 5,
+        "category": "Adivinanza",
+        "question": "Es la relación entre la masa de un cuerpo y su volumén",
+        "options": [],
+        "correctAnswer": "Densidad",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_e_i_i_a_"
+    },
+    {
+        "id": 6,
+        "category": "Adivinanza",
+        "question": "Es la magnitud que mide la energía interna de un cuerpo",
+        "options": [],
+        "correctAnswer": "Temperatura",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "_e_i_e_a_u_a"
+    },
+    {
+        "id": 7,
+        "category": "Adivinanza",
+        "question": "Es un verbo que no necesita un objeto directo",
+        "options": [],
+        "correctAnswer": "Intransitivo",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "In_r_n_____o"
+    },
+    {
+        "id": 8,
+        "category": "Adivinanza",
+        "question": "Es un verbo que conecta el sujeto con el predicado",
+        "options": [],
+        "correctAnswer": "Copulativo",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "C_P_L_T_V_"
+    },
+    {
+        "id": 9,
+        "category": "Adivinanza",
+        "question": "Es considerada la capital del imperio inca",
+        "options": [],
+        "correctAnswer": "Cuzco",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "C_Z_O"
+    },
+    {
+        "id": 10,
+        "category": "Adivinanza",
+        "question": "Es un instrumento de percusión similar a un sonajero",
+        "options": [],
+        "correctAnswer": "Maraca",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "M_R_C_"
+    },
+    {
+        "id": 11,
+        "category": "Adivinanza",
+        "question": "Es la medición de la audiencia televisiva",
+        "options": [],
+        "correctAnswer": "Rating",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "R_T_N_"
+    },
+    {
+        "id": 12,
+        "category": "Adivinanza",
+        "question": "La perforación en el cuerpo para insertar una joya es un...",
+        "options": [],
+        "correctAnswer": "Piercing",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "P_E_C_N_"
+    },
+    {
+        "id": 13,
+        "category": "Adivinanza",
+        "question": "La pintura sobre yeso húmedo es un...",
+        "options": [],
+        "correctAnswer": "Fresco",
+        "difficulty": "fácil",
+        "type": "typed",
+        "placeholder": "F_E_C_"
+    }
+]

@@ -1,0 +1,46 @@
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+}
+
+.svgKeyboard {
+    max-width: 600px;
+    width: calc(100% + 0.9rem);
+    height: auto;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+    pointer-events: auto;
+}
+
+.svgKey {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    transform-origin: center;
+}
+
+.svgKey:hover .keyRect {
+    fill: var(--color-primary-400);
+    stroke: var(--color-primary-600);
+}
+
+.svgKey:hover .keyPath {
+    fill: var(--color-surface-900);
+}
+
+.svgKey:active {
+    transform: scale(0.95);
+}
+
+.keyRect {
+    fill: var(--color-surface-800);
+    stroke: var(--color-surface-700);
+    stroke-width: 1.5;
+    rx: 4px;
+    transition: all var(--transition-timing-function-snappy);
+}
+
+.keyPath {
+    fill: var(--color-surface-50);
+    transition: all var(--transition-timing-function-snappy);
+}
