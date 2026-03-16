@@ -12,12 +12,12 @@
     {
         "id": 1,
         "category": "Adivinanza",
-        "question": "Es una sustancia que alivia, suaviza o calma",
+        "question": "Es algo o alguien ampliamente conocido",
         "options": [],
-        "correctAnswer": "Balzamo",
+        "correctAnswer": "Famoso",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "_a_z_m_"
+        "placeholder": "F___S_"
     },
     {
         "id": 2,
@@ -37,7 +37,7 @@
         "correctAnswer": "Caverna",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "_a_e_a_a"
+        "placeholder": "C_V_R_A"
     },
     {
         "id": 4,
@@ -57,37 +57,37 @@
         "correctAnswer": "Densidad",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "_e_i_i_a_"
+        "placeholder": "D_N_I_A_"
     },
     {
         "id": 6,
         "category": "Adivinanza",
-        "question": "Es la magnitud que mide la energía interna de un cuerpo",
+        "question": "Que está en constante viaje o desplazamiento",
         "options": [],
-        "correctAnswer": "Temperatura",
+        "correctAnswer": "Nomade",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "_e_i_e_a_u_a"
+        "placeholder": "N_M_D_E"
     },
     {
         "id": 7,
         "category": "Adivinanza",
-        "question": "Es un verbo que no necesita un objeto directo",
+        "question": "Terreno inculto y sin edificar donde suelen jugar los muchachos",
         "options": [],
-        "correctAnswer": "Intransitivo",
+        "correctAnswer": "Potrero",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "In_r_n_____o"
+        "placeholder": "P_T_R_R_"
     },
     {
         "id": 8,
         "category": "Adivinanza",
-        "question": "Es un verbo que conecta el sujeto con el predicado",
+        "question": "Ganas y necesidad de comer",
         "options": [],
-        "correctAnswer": "Copulativo",
+        "correctAnswer": "Hambre",
         "difficulty": "fácil",
         "type": "typed",
-        "placeholder": "C_P_L_T_V_"
+        "placeholder": "H_M_R_"
     },
     {
         "id": 9,

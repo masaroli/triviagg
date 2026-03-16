@@ -8,13 +8,20 @@ import PlayingScreen from './PlayingScreen';
 import FinishedScreen from './Finished';
 
 function shuffle(questions: Question[]): Question[] {
-    const typed  = questions.filter(q => q.type === 'typed');
-    const choice = questions.filter(q => q.type === 'choice').sort(() => Math.random() - 0.5);
-    return [...typed, ...choice].slice(0, 10);
+    const typed = questions
+        .filter(q => q.type === 'typed')
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 5);
+    const choice = questions
+        .filter(q => q.type === 'choice')
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 5);
+
+    return [...typed, ...choice].sort(() => Math.random() - 0.5);
 }
 
 export default function TriviaGame({ questions }: { questions: Question[] }) {
-    const phase     = useGameStore(s => s.phase);
+    const phase = useGameStore(s => s.phase);
     const startGame = useGameStore(s => s.startGame);
     const restartGame = useGameStore(s => s.restartGame);
 

@@ -10,6 +10,7 @@
       "1986, 1990 y 2014"
     ],
     "correctAnswer": "1978, 1986 y 2022",
+    "type": "choice",
     "difficulty": "fácil"
   },
   {
@@ -22,6 +23,7 @@
       "Aconcagua",
       "Ojos del Salado"
     ],
+    "type": "choice",
     "correctAnswer": "Aconcagua",
     "difficulty": "fácil"
   },
@@ -35,6 +37,7 @@
       "1816",
       "1810"
     ],
+    "type": "choice",
     "correctAnswer": "1816",
     "difficulty": "fácil"
   },
@@ -48,6 +51,7 @@
       "Mendoza",
       "Córdoba"
     ],
+    "type": "choice",
     "correctAnswer": "Tucumán",
     "difficulty": "medio"
   },
@@ -61,6 +65,7 @@
       "Ernesto Sabato",
       "Jorge Luis Borges"
     ],
+    "type": "choice",
     "correctAnswer": "Jorge Luis Borges",
     "difficulty": "medio"
   },
@@ -74,6 +79,7 @@
       "Juan Domingo Perón",
       "Arturo Frondizi"
     ],
+    "type": "choice",
     "correctAnswer": "Juan Domingo Perón",
     "difficulty": "medio"
   },
@@ -87,6 +93,7 @@
       "Río Uruguay",
       "Río de la Plata"
     ],
+    "type": "choice",
     "correctAnswer": "Río Paraná",
     "difficulty": "fácil"
   },
@@ -100,6 +107,7 @@
       "Tereré",
       "Té negro"
     ],
+    "type": "choice",
     "correctAnswer": "Mate",
     "difficulty": "fácil"
   },
@@ -113,6 +121,7 @@
       "Nueve reinas",
       "Relatos salvajes"
     ],
+    "type": "choice",
     "correctAnswer": "El secreto de sus ojos",
     "difficulty": "medio"
   },
@@ -126,6 +135,7 @@
       "Peso ley",
       "Peso moneda nacional"
     ],
+    "type": "choice",
     "correctAnswer": "Peso argentino",
     "difficulty": "fácil"
   },
@@ -139,6 +149,7 @@
       "René Favaloro",
       "Luis Federico Leloir"
     ],
+    "type": "choice",
     "correctAnswer": "Bernardo Houssay",
     "difficulty": "difícil"
   },
@@ -152,6 +163,7 @@
       "Astor Piazzolla",
       "Julio Sosa"
     ],
+    "type": "choice",
     "correctAnswer": "Carlos Gardel",
     "difficulty": "fácil"
   },
@@ -165,6 +177,7 @@
       "Patricio Rey y sus Redonditos de Ricota",
       "Soda Stereo"
     ],
+    "type": "choice",
     "correctAnswer": "Soda Stereo",
     "difficulty": "fácil"
   },
@@ -178,6 +191,7 @@
       "Racing Club",
       "River Plate"
     ],
+    "type": "choice",
     "correctAnswer": "River Plate",
     "difficulty": "fácil"
   },
@@ -191,6 +205,7 @@
       "Tierra del Fuego",
       "Santa Cruz"
     ],
+    "type": "choice",
     "correctAnswer": "Santa Cruz",
     "difficulty": "fácil"
   },
@@ -204,6 +219,7 @@
       "Diego Maradona",
       "Lionel Messi"
     ],
+    "type": "choice",
     "correctAnswer": "Lionel Messi",
     "difficulty": "fácil"
   },
@@ -217,6 +233,7 @@
       "Vigilante",
       "Alfajor"
     ],
+    "type": "choice",
     "correctAnswer": "Alfajor",
     "difficulty": "fácil"
   },
@@ -230,6 +247,7 @@
       "Guerra Gaucha",
       "Éxodo Jujeño"
     ],
+    "type": "choice",
     "correctAnswer": "Revolución de Mayo",
     "difficulty": "fácil"
   },
@@ -243,6 +261,7 @@
       "Nik",
       "Liniers"
     ],
+    "type": "choice",
     "correctAnswer": "Quino",
     "difficulty": "fácil"
   },
@@ -256,6 +275,7 @@
       "Parque Nacional Talampaya",
       "Parque Nacional Iguazú"
     ],
+    "type": "choice",
     "correctAnswer": "Parque Nacional Iguazú",
     "difficulty": "fácil"
   },
@@ -269,6 +289,7 @@
       "5",
       "7"
     ],
+    "type": "choice",
     "correctAnswer": "7",
     "difficulty": "fácil"
   },
@@ -282,6 +303,7 @@
       "Trompeta",
       "Batería"
     ],
+    "type": "choice",
     "correctAnswer": "Piano / Teclado",
     "difficulty": "fácil"
   },
@@ -295,6 +317,7 @@
       "4",
       "5"
     ],
+    "type": "choice",
     "correctAnswer": "5",
     "difficulty": "medio"
   },
@@ -308,6 +331,7 @@
       "Guillermo Coria",
       "Juan Martín del Potro"
     ],
+    "type": "choice",
     "correctAnswer": "Juan Martín del Potro",
     "difficulty": "fácil"
   },
@@ -321,6 +345,7 @@
       "Susana Giménez",
       "Moria Casán"
     ],
+    "type": "choice",
     "correctAnswer": "Mirtha Legrand",
     "difficulty": "fácil"
   },
@@ -334,6 +359,7 @@
       "Canal Beagle",
       "Estrecho de San Vicente"
     ],
+    "type": "choice",
     "correctAnswer": "Pasaje de Drake",
     "difficulty": "difícil"
   },
@@ -347,6 +373,7 @@
       "Miguel Ángel",
       "Vincent van Gogh"
     ],
+    "type": "choice",
     "correctAnswer": "Leonardo da Vinci",
     "difficulty": "fácil"
   },
@@ -360,6 +387,7 @@
       "Emanuel Ginóbili",
       "Andrés Nocioni"
     ],
+    "type": "choice",
     "correctAnswer": "Emanuel Ginóbili",
     "difficulty": "fácil"
   },
@@ -373,6 +401,7 @@
       "Océano Índico",
       "Océano Ártico"
     ],
+    "type": "choice",
     "correctAnswer": "Océano Pacífico",
     "difficulty": "fácil"
   },
@@ -386,6 +415,7 @@
       "CO2",
       "O2"
     ],
+    "type": "choice",
     "correctAnswer": "H2O",
     "difficulty": "fácil"
   },
@@ -399,6 +429,7 @@
       "Manuel Belgrano",
       "Mariano Moreno"
     ],
+    "type": "choice",
     "correctAnswer": "Manuel Belgrano",
     "difficulty": "fácil"
   },
@@ -412,6 +443,7 @@
       "Mar del Plata",
       "La Plata"
     ],
+    "type": "choice",
     "correctAnswer": "La Plata",
     "difficulty": "fácil"
   },
@@ -425,6 +457,7 @@
       "Walter Olmos",
       "Leo Mattioli"
     ],
+    "type": "choice",
     "correctAnswer": "Rodrigo Bueno",
     "difficulty": "fácil"
   },
@@ -438,6 +471,7 @@
       "Escoba de 15",
       "Casita Robada"
     ],
+    "type": "choice",
     "correctAnswer": "Truco",
     "difficulty": "fácil"
   },
@@ -451,6 +485,7 @@
       "Dardo Fuseneco",
       "Coki Argento"
     ],
+    "type": "choice",
     "correctAnswer": "Pepe Argento",
     "difficulty": "fácil"
   },
@@ -464,6 +499,7 @@
       "Canadá",
       "Rusia"
     ],
+    "type": "choice",
     "correctAnswer": "Rusia",
     "difficulty": "fácil"
   },
@@ -477,6 +513,7 @@
       "Venus",
       "Mercurio"
     ],
+    "type": "choice",
     "correctAnswer": "Mercurio",
     "difficulty": "fácil"
   },
@@ -490,6 +527,7 @@
       "Relato de un náufrago",
       "Crónica de una muerte anunciada"
     ],
+    "type": "choice",
     "correctAnswer": "Cien años de soledad",
     "difficulty": "medio"
   },
@@ -503,6 +541,7 @@
       "Boca Juniors",
       "Argentinos Juniors"
     ],
+    "type": "choice",
     "correctAnswer": "Argentinos Juniors",
     "difficulty": "fácil"
   },
@@ -516,6 +555,7 @@
       "1820",
       "1810"
     ],
+    "type": "choice",
     "correctAnswer": "1817",
     "difficulty": "medio"
   },
@@ -529,6 +569,7 @@
       "Bife de Chorizo",
       "Asado de tira"
     ],
+    "type": "choice",
     "correctAnswer": "Entraña",
     "difficulty": "medio"
   },
@@ -542,6 +583,7 @@
       "Almagro / La Boca",
       "Belgrano"
     ],
+    "type": "choice",
     "correctAnswer": "Almagro / La Boca",
     "difficulty": "difícil"
   },
@@ -555,6 +597,7 @@
       "364",
       "367"
     ],
+    "type": "choice",
     "correctAnswer": "366",
     "difficulty": "fácil"
   },
@@ -568,6 +611,7 @@
       "Santa Cruz",
       "Chubut"
     ],
+    "type": "choice",
     "correctAnswer": "Río Negro",
     "difficulty": "fácil"
   },
@@ -581,6 +625,7 @@
       "Martín Fierro",
       "Gauchito Gil"
     ],
+    "type": "choice",
     "correctAnswer": "Martín Fierro",
     "difficulty": "fácil"
   },
@@ -594,6 +639,7 @@
       "6",
       "3"
     ],
+    "type": "choice",
     "correctAnswer": "5",
     "difficulty": "fácil"
   },
@@ -607,6 +653,7 @@
       "Nitrógeno",
       "Helio"
     ],
+    "type": "choice",
     "correctAnswer": "Dióxido de carbono",
     "difficulty": "fácil"
   },
@@ -620,6 +667,7 @@
       "Chino Mandarín",
       "Hindi"
     ],
+    "type": "choice",
     "correctAnswer": "Chino Mandarín",
     "difficulty": "medio"
   },
@@ -633,6 +681,7 @@
       "Tato Bores",
       "Jorge Porcel"
     ],
+    "type": "choice",
     "correctAnswer": "Juan Carlos Altavista",
     "difficulty": "medio"
   },
@@ -646,6 +695,7 @@
       "Valeria Lynch",
       "Mercedes Sosa"
     ],
+    "type": "choice",
     "correctAnswer": "Mercedes Sosa",
     "difficulty": "fácil"
   },
@@ -659,6 +709,7 @@
       "Santiago del Moro",
       "Wanda Nara"
     ],
+    "type": "choice",
     "correctAnswer": "Wanda Nara",
     "difficulty": "fácil"
   },
@@ -672,6 +723,7 @@
       "Galileo Galilei",
       "Nikola Tesla"
     ],
+    "type": "choice",
     "correctAnswer": "Albert Einstein",
     "difficulty": "fácil"
   },
@@ -685,6 +737,7 @@
       "2 de Abril",
       "25 de Mayo"
     ],
+    "type": "choice",
     "correctAnswer": "24 de Marzo",
     "difficulty": "fácil"
   },
@@ -698,6 +751,7 @@
       "Misisipi",
       "Yangtsé"
     ],
+    "type": "choice",
     "correctAnswer": "Amazonas",
     "difficulty": "medio"
   },
@@ -711,6 +765,7 @@
       "Froilán González",
       "Gastón Mazzacane"
     ],
+    "type": "choice",
     "correctAnswer": "Juan Manuel Fangio",
     "difficulty": "fácil"
   },
@@ -724,6 +779,7 @@
       "Justo José de Urquiza",
       "Bartolomé Mitre"
     ],
+    "type": "choice",
     "correctAnswer": "Bernardino Rivadavia",
     "difficulty": "medio"
   },
@@ -737,6 +793,7 @@
       "Platón",
       "Sócrates"
     ],
+    "type": "choice",
     "correctAnswer": "Sócrates",
     "difficulty": "medio"
   },
@@ -750,6 +807,7 @@
       "Rodolfo Páez",
       "Fernando Páez"
     ],
+    "type": "choice",
     "correctAnswer": "Rodolfo Páez",
     "difficulty": "medio"
   },
@@ -763,6 +821,7 @@
       "Estómago",
       "Páncreas"
     ],
+    "type": "choice",
     "correctAnswer": "Páncreas",
     "difficulty": "medio"
   },
@@ -776,6 +835,7 @@
       "Un escarabajo",
       "Una mosca"
     ],
+    "type": "choice",
     "correctAnswer": "Una mosca",
     "difficulty": "fácil"
   },
@@ -789,6 +849,7 @@
       "Buenos Aires",
       "Córdoba"
     ],
+    "type": "choice",
     "correctAnswer": "Tucumán",
     "difficulty": "medio"
   },
@@ -802,6 +863,7 @@
       "Cabo San Pío",
       "Punta Dungeness"
     ],
+    "type": "choice",
     "correctAnswer": "Cabo San Pío",
     "difficulty": "difícil"
   },
@@ -815,6 +877,7 @@
       "Buenos Aires",
       "San Juan"
     ],
+    "type": "choice",
     "correctAnswer": "Corrientes",
     "difficulty": "fácil"
   },
@@ -828,6 +891,7 @@
       "Tenis",
       "Vóley"
     ],
+    "type": "choice",
     "correctAnswer": "Tenis",
     "difficulty": "fácil"
   },
@@ -841,6 +905,7 @@
       "Donatello",
       "Rafael"
     ],
+    "type": "choice",
     "correctAnswer": "Miguel Ángel",
     "difficulty": "fácil"
   },
@@ -854,6 +919,7 @@
       "Italia",
       "Grecia"
     ],
+    "type": "choice",
     "correctAnswer": "Italia",
     "difficulty": "fácil"
   },
@@ -867,6 +933,7 @@
       "Carlos Saavedra Lamas",
       "Adolfo Pérez Esquivel"
     ],
+    "type": "choice",
     "correctAnswer": "Adolfo Pérez Esquivel",
     "difficulty": "difícil"
   },
@@ -880,6 +947,7 @@
       "Platino",
       "Plata"
     ],
+    "type": "choice",
     "correctAnswer": "Rodio",
     "difficulty": "difícil"
   },
@@ -893,6 +961,7 @@
       "Jujuy",
       "Misiones"
     ],
+    "type": "choice",
     "correctAnswer": "Tucumán",
     "difficulty": "fácil"
   },
@@ -906,6 +975,7 @@
       "Alemania",
       "Francia"
     ],
+    "type": "choice",
     "correctAnswer": "Francia",
     "difficulty": "fácil"
   },
@@ -919,6 +989,7 @@
       "Leo Montero",
       "Guido Kaczka"
     ],
+    "type": "choice",
     "correctAnswer": "Marley",
     "difficulty": "medio"
   },
@@ -932,6 +1003,7 @@
       "Chamamé",
       "Folklore"
     ],
+    "type": "choice",
     "correctAnswer": "Cuarteto",
     "difficulty": "fácil"
   },
@@ -945,6 +1017,7 @@
       "Tibia",
       "Húmero"
     ],
+    "type": "choice",
     "correctAnswer": "Fémur",
     "difficulty": "fácil"
   },
@@ -958,6 +1031,7 @@
       "Selección de Vóley Femenino",
       "Selección de Fútbol Femenino"
     ],
+    "type": "choice",
     "correctAnswer": "Selección de Hockey Femenino",
     "difficulty": "fácil"
   },
@@ -971,6 +1045,7 @@
       "Copa Intercontinental",
       "Recopa Sudamericana"
     ],
+    "type": "choice",
     "correctAnswer": "Copa Libertadores",
     "difficulty": "fácil"
   },
@@ -984,6 +1059,7 @@
       "Asia",
       "Europa"
     ],
+    "type": "choice",
     "correctAnswer": "Europa",
     "difficulty": "fácil"
   },
@@ -997,6 +1073,7 @@
       "Mónaco",
       "San Marino"
     ],
+    "type": "choice",
     "correctAnswer": "Ciudad del Vaticano",
     "difficulty": "medio"
   },
@@ -1010,6 +1087,7 @@
       "Tom Holland",
       "Elijah Wood"
     ],
+    "type": "choice",
     "correctAnswer": "Daniel Radcliffe",
     "difficulty": "fácil"
   },
@@ -1023,6 +1101,7 @@
       "Pepsi Music",
       "Lollapalooza Argentina"
     ],
+    "type": "choice",
     "correctAnswer": "Cosquín Rock",
     "difficulty": "fácil"
   },
@@ -1036,6 +1115,7 @@
       "Europa",
       "Oceanía"
     ],
+    "type": "choice",
     "correctAnswer": "África",
     "difficulty": "fácil"
   },
@@ -1049,6 +1129,7 @@
       "Cacao y Azúcar",
       "Agua y Azúcar"
     ],
+    "type": "choice",
     "correctAnswer": "Leche y Azúcar",
     "difficulty": "fácil"
   },
@@ -1062,6 +1143,7 @@
       "Julio Argentino Roca",
       "Nicolás Avellaneda"
     ],
+    "type": "choice",
     "correctAnswer": "Domingo Faustino Sarmiento",
     "difficulty": "fácil"
   },
@@ -1075,6 +1157,7 @@
       "Sahara",
       "Kalahari"
     ],
+    "type": "choice",
     "correctAnswer": "Sahara",
     "difficulty": "fácil"
   },
@@ -1088,6 +1171,7 @@
       "Torre",
       "Reina"
     ],
+    "type": "choice",
     "correctAnswer": "Caballo",
     "difficulty": "fácil"
   },
@@ -1101,6 +1185,7 @@
       "50",
       "90"
     ],
+    "type": "choice",
     "correctAnswer": "100",
     "difficulty": "fácil"
   },
@@ -1114,6 +1199,7 @@
       "Mario Pergolini",
       "Julián Weich"
     ],
+    "type": "choice",
     "correctAnswer": "Marcelo Tinelli",
     "difficulty": "fácil"
   },
@@ -1127,6 +1213,7 @@
       "Charly García",
       "Andrés Calamaro"
     ],
+    "type": "choice",
     "correctAnswer": "Fito Páez",
     "difficulty": "fácil"
   },
@@ -1140,6 +1227,7 @@
       "Una historieta de ciencia ficción",
       "Una pintura famosa"
     ],
+    "type": "choice",
     "correctAnswer": "Una historieta de ciencia ficción",
     "difficulty": "medio"
   },
@@ -1153,6 +1241,7 @@
       "4",
       "7"
     ],
+    "type": "choice",
     "correctAnswer": "5",
     "difficulty": "fácil"
   },
@@ -1166,6 +1255,7 @@
       "1978",
       "1976"
     ],
+    "type": "choice",
     "correctAnswer": "1982",
     "difficulty": "fácil"
   },
@@ -1179,6 +1269,7 @@
       "Yen",
       "Rupia"
     ],
+    "type": "choice",
     "correctAnswer": "Yen",
     "difficulty": "fácil"
   },
@@ -1192,6 +1283,7 @@
       "Murciélago",
       "Pingüino"
     ],
+    "type": "choice",
     "correctAnswer": "Murciélago",
     "difficulty": "medio"
   },
@@ -1205,6 +1297,7 @@
       "George R.R. Martin",
       "J.K. Rowling"
     ],
+    "type": "choice",
     "correctAnswer": "J.K. Rowling",
     "difficulty": "fácil"
   },
@@ -1218,6 +1311,7 @@
       "Tatengues",
       "Triperos"
     ],
+    "type": "choice",
     "correctAnswer": "Pincharratas",
     "difficulty": "medio"
   },
@@ -1231,6 +1325,7 @@
       "Imperio Romano",
       "Imperio Ptolemaico (Egipto)"
     ],
+    "type": "choice",
     "correctAnswer": "Imperio Ptolemaico (Egipto)",
     "difficulty": "medio"
   },
@@ -1244,6 +1339,7 @@
       "Bandoneón",
       "Violín"
     ],
+    "type": "choice",
     "correctAnswer": "Bandoneón",
     "difficulty": "fácil"
   },
@@ -1257,6 +1353,7 @@
       "Cinzano",
       "Fernet"
     ],
+    "type": "choice",
     "correctAnswer": "Fernet",
     "difficulty": "fácil"
   },
@@ -1270,6 +1367,7 @@
       "Roma",
       "París"
     ],
+    "type": "choice",
     "correctAnswer": "París",
     "difficulty": "fácil"
   },
@@ -1283,6 +1381,7 @@
       "Antocianina",
       "Melanina"
     ],
+    "type": "choice",
     "correctAnswer": "Clorofila",
     "difficulty": "fácil"
   },
@@ -1296,6 +1395,7 @@
       "Pibe",
       "Yunta / Compinche"
     ],
+    "type": "choice",
     "correctAnswer": "Yunta / Compinche",
     "difficulty": "medio"
   },
@@ -1309,6 +1409,7 @@
       "1485",
       "1510"
     ],
+    "type": "choice",
     "correctAnswer": "1492",
     "difficulty": "fácil"
   },
@@ -1322,6 +1423,7 @@
       "São Paulo",
       "Salvador"
     ],
+    "type": "choice",
     "correctAnswer": "Brasilia",
     "difficulty": "fácil"
   },
@@ -1335,6 +1437,7 @@
       "Júpiter",
       "Saturno"
     ],
+    "type": "choice",
     "correctAnswer": "Marte",
     "difficulty": "fácil"
   },
@@ -1348,6 +1451,7 @@
       "Américo Vespucio",
       "Hernán Cortés"
     ],
+    "type": "choice",
     "correctAnswer": "Fernando de Magallanes",
     "difficulty": "medio"
   },
@@ -1361,6 +1465,7 @@
       "Concepción",
       "La Serena"
     ],
+    "type": "choice",
     "correctAnswer": "Santiago",
     "difficulty": "fácil"
   },
@@ -1374,6 +1479,7 @@
       "Hidrógeno",
       "Dióxido de carbono"
     ],
+    "type": "choice",
     "correctAnswer": "Nitrógeno",
     "difficulty": "medio"
   },
@@ -1387,6 +1493,7 @@
       "11",
       "12"
     ],
+    "type": "choice",
     "correctAnswer": "11",
     "difficulty": "fácil"
   },
@@ -1400,6 +1507,7 @@
       "Colonia",
       "Salto"
     ],
+    "type": "choice",
     "correctAnswer": "Montevideo",
     "difficulty": "fácil"
   },
@@ -1413,6 +1521,7 @@
       "Corazón",
       "Hígado"
     ],
+    "type": "choice",
     "correctAnswer": "Corazón",
     "difficulty": "fácil"
   },
@@ -1426,6 +1535,7 @@
       "Inglaterra",
       "Estados Unidos"
     ],
+    "type": "choice",
     "correctAnswer": "Inglaterra",
     "difficulty": "medio"
   },
@@ -1439,6 +1549,7 @@
       "Ernesto Sabato",
       "Adolfo Bioy Casares"
     ],
+    "type": "choice",
     "correctAnswer": "Julio Cortázar",
     "difficulty": "medio"
   },
@@ -1452,6 +1563,7 @@
       "La Luna",
       "Ío"
     ],
+    "type": "choice",
     "correctAnswer": "La Luna",
     "difficulty": "fácil"
   },
@@ -1465,6 +1577,7 @@
       "Argentino",
       "Nahuel Huapi"
     ],
+    "type": "choice",
     "correctAnswer": "Titicaca",
     "difficulty": "medio"
   },
@@ -1478,6 +1591,7 @@
       "4",
       "5"
     ],
+    "type": "choice",
     "correctAnswer": "3",
     "difficulty": "medio"
   },
@@ -1491,6 +1605,7 @@
       "C",
       "D"
     ],
+    "type": "choice",
     "correctAnswer": "D",
     "difficulty": "fácil"
   },
@@ -1504,6 +1619,7 @@
       "Himalaya",
       "Pirineos"
     ],
+    "type": "choice",
     "correctAnswer": "Andes",
     "difficulty": "fácil"
   },
@@ -1517,6 +1633,7 @@
       "Manuel Belgrano",
       "Bernardo O’Higgins"
     ],
+    "type": "choice",
     "correctAnswer": "José de San Martín",
     "difficulty": "fácil"
   },
@@ -1530,6 +1647,7 @@
       "180",
       "230"
     ],
+    "type": "choice",
     "correctAnswer": "206",
     "difficulty": "medio"
   },
@@ -1543,6 +1661,7 @@
       "Yangtsé",
       "Danubio"
     ],
+    "type": "choice",
     "correctAnswer": "Amazonas",
     "difficulty": "medio"
   },
@@ -1556,6 +1675,7 @@
       "Astor Piazzolla",
       "Aníbal Troilo"
     ],
+    "type": "choice",
     "correctAnswer": "Gerardo Matos Rodríguez",
     "difficulty": "difícil"
   },
@@ -1569,6 +1689,7 @@
       "1991",
       "1985"
     ],
+    "type": "choice",
     "correctAnswer": "1989",
     "difficulty": "medio"
   },
@@ -1582,6 +1703,7 @@
       "Asia",
       "América"
     ],
+    "type": "choice",
     "correctAnswer": "Asia",
     "difficulty": "fácil"
   },
@@ -1595,6 +1717,7 @@
       "Oxígeno",
       "Óxido"
     ],
+    "type": "choice",
     "correctAnswer": "Oxígeno",
     "difficulty": "fácil"
   },
@@ -1608,6 +1731,7 @@
       "4",
       "5"
     ],
+    "type": "choice",
     "correctAnswer": "4",
     "difficulty": "fácil"
   },
@@ -1621,6 +1745,7 @@
       "Sevilla",
       "Valencia"
     ],
+    "type": "choice",
     "correctAnswer": "Madrid",
     "difficulty": "fácil"
   },
@@ -1634,6 +1759,7 @@
       "Urano",
       "Neptuno"
     ],
+    "type": "choice",
     "correctAnswer": "Saturno",
     "difficulty": "fácil"
   },
@@ -1647,6 +1773,7 @@
       "Yuri Gagarin",
       "Michael Collins"
     ],
+    "type": "choice",
     "correctAnswer": "Neil Armstrong",
     "difficulty": "fácil"
   },
@@ -1660,6 +1787,7 @@
       "Ottawa",
       "Montreal"
     ],
+    "type": "choice",
     "correctAnswer": "Ottawa",
     "difficulty": "medio"
   },
@@ -1673,6 +1801,7 @@
       "Riñón",
       "Estómago"
     ],
+    "type": "choice",
     "correctAnswer": "Cerebro",
     "difficulty": "fácil"
   },
@@ -1686,6 +1815,7 @@
       "Francia",
       "Croacia"
     ],
+    "type": "choice",
     "correctAnswer": "Francia",
     "difficulty": "fácil"
   },
@@ -1700,6 +1830,7 @@
       "Salvador Dalí"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Vincent van Gogh"
   },
   {
@@ -1713,6 +1844,7 @@
       "Raúl Soldi"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Antonio Berni"
   },
   {
@@ -1726,6 +1858,7 @@
       "Caravaggio"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Miguel Ángel"
   },
   {
@@ -1739,6 +1872,7 @@
       "Emilio Pettoruti"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Benito Quinquela Martín"
   },
   {
@@ -1752,6 +1886,7 @@
       "René Magritte"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Salvador Dalí"
   },
   {
@@ -1765,6 +1900,7 @@
       "Joan Miró"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Pablo Picasso"
   },
   {
@@ -1778,6 +1914,7 @@
       "Tiziano"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Leonardo da Vinci"
   },
   {
@@ -1791,6 +1928,7 @@
       "Pettoruti"
     ],
     "difficulty": "dificil",
+    "type": "choice",
     "correctAnswer": "Antonio Berni"
   },
   {
@@ -1804,6 +1942,7 @@
       "Mondrian"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Vincent van Gogh"
   },
   {
@@ -1817,6 +1956,7 @@
       "Joan Miró"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Pablo Picasso"
   },
   {
@@ -1830,6 +1970,7 @@
       "Pettoruti"
     ],
     "difficulty": "dificil",
+    "type": "choice",
     "correctAnswer": "Xul Solar"
   },
   {
@@ -1843,6 +1984,7 @@
       "Gustav Klimt"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Edvard Munch"
   },
   {
@@ -1856,6 +1998,7 @@
       "Murillo"
     ],
     "difficulty": "medio",
+    "type": "choice",
     "correctAnswer": "Velázquez"
   },
   {
@@ -1869,6 +2012,7 @@
       "Quinquela"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Emilio Pettoruti"
   },
   {
@@ -1882,6 +2026,7 @@
       "Kandinsky"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Gustav Klimt"
   },
   {
@@ -1895,6 +2040,7 @@
       "Rodin"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Miguel Ángel"
   },
   {
@@ -1908,6 +2054,7 @@
       "Manet"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Claude Monet"
   },
   {
@@ -1921,6 +2068,7 @@
       "Maillol"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Rodin"
   },
   {
@@ -1934,6 +2082,7 @@
       "Rubens"
     ],
     "difficulty": "difícil",
+    "type": "choice",
     "correctAnswer": "Johannes Vermeer"
   },
   {
